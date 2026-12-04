@@ -84,6 +84,15 @@
 .document-previews .followup-preview td:last-child { text-align: left; font-weight: 400; }
 @media (max-width: 850px) { .document-previews { grid-template-columns: 1fr; } }
 @media (max-width: 450px) { .document-previews .report-table { font-size: .825rem; } }
+
+.scope-card dl { margin: 12px 0 0; }
+.scope-card dt { font-size: .9rem; font-weight: 700; color: #173d71; }
+.scope-card dd { margin: 2px 0 0; font-size: .9375rem; line-height: 1.65; }
+.scope-card dd + dt { margin-top: 12px; }
+.service-order .scope-note { margin-bottom: 10px; }
+.card .service-record { box-sizing: border-box; min-height: 160px; margin-bottom: 15px; padding: 15px; background: #edf4fc; border: 1px solid #d9e4f1; border-radius: 8px; }
+.card .service-record p { margin: 0; font-size: 1rem; font-weight: 700; color: #173d71; }
+.card .service-record ul { margin: 8px 0 0; padding-left: 20px; font-size: .9375rem; line-height: 1.65; }
 </style>
 </head>
 <body>
@@ -91,15 +100,46 @@
 <header class="header"><div class="header-row wrap"><a class="brand" href="#" aria-label="스탁원 홈"><span class="logo" aria-hidden="true"><img src="assets/mobile/stockone-logo.webp" alt="" width="549" height="1280"></span><span class="brand-word">STOCK<b>ONE</b><small>재고조사 전문업체 · 스탁원</small></span></a><nav class="nav" aria-label="주 메뉴"><a href="#about">회사소개</a><a href="#services">서비스 안내</a><a href="#process">진행 절차</a><a href="#report">결과표 예시</a></nav><a class="btn dark inquiry-link" href="contact.html">재고조사문의 <span>↗</span></a><button class="menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu"><i></i><i></i></button></div><nav class="mobile" id="mobile-menu" aria-label="모바일 메뉴" hidden><a href="#about">회사소개</a><a href="#services">서비스 안내</a><a href="#process">진행 절차</a><a href="#report">결과표 예시</a><a class="inquiry-link" href="contact.html">재고조사문의</a></nav></header>
 <main id="main">
 <section class="hero"><div class="hero-grid wrap"><div><p class="eyebrow"><span class="dot"></span> 매장 · 창고 · 정기 재고실사</p><h1>의류·신발 재고조사<br>전문업체 <em>스탁원</em></h1><p class="hero-copy">스탁원이 매장과 창고를 방문해 의류·신발의 실물 수량을 조사합니다. 구역·품번·색상·사이즈별 결과표를 전달하며, 전산 대조를 요청하시면 차이가 난 품목을 재확인해 내역을 정리합니다.</p><a class="btn blue inquiry-link" href="contact.html">재고조사문의 <span>↗</span></a><a class="hero-report-link" href="#report">받으실 결과표 화면에서 보기</a></div><figure class="hero-photo"><img src="assets/mobile/inventory-team.webp" alt="의류 매장에서 스캐너로 상품을 확인하고 재고 내용을 기록하는 두 사람" width="720" height="658" decoding="async"><figcaption>매장 재고조사 작업 예시</figcaption></figure></div></section>
-<section class="service-order wrap" aria-labelledby="service-order-heading">
-  <h2 id="service-order-heading">스탁원에 의뢰할 수 있는 재고조사</h2>
-  <p>현장 실사를 기본으로 하며, 조사 목적에 맞춰 전산 대조나 이전 실사와의 비교를 함께 협의합니다.</p>
+<section id="service-scope" class="service-order wrap" aria-labelledby="service-order-heading">
+  <h2 id="service-order-heading">재고조사 의뢰 범위와 전달 항목</h2>
+  <p>스탁원에 의뢰하실 수 있는 작업입니다. 조사할 장소와 구역, 전산 재고 대조 여부를 협의한 뒤 현장 실사를 진행합니다.</p>
   <div class="service-order-grid">
-    <article><h3>매장·창고 실물 집계</h3><p>진열 상품, 매장 보관실, 창고 랙의 재고를 구역별로 조사합니다. 결과표에서 어떤 구역에 어떤 상품이 몇 장 또는 몇 켤레 있는지 확인할 수 있습니다.</p></article>
-    <article><h3>전산 재고 대조와 재검수</h3><p>고객사가 제공한 기준 재고와 실사 수량을 품목별로 비교합니다. 차이가 난 품목은 다시 확인하고, 판매·입출고·이동 내역 등 후속 확인이 필요한 사항을 표시합니다.</p></article>
-    <article><h3>정기 실사·시즌 마감·인수인계</h3><p>월별·분기별 실사, 시즌 마감, 매장 인수인계 일정에 맞춰 조사합니다. 이전 결과와 비교하는 경우 구역과 품목코드 기준을 맞춥니다.</p></article>
+    <article class="scope-card">
+      <h3>매장·창고 방문 실사</h3>
+      <dl>
+        <dt>고객사가 알려주실 사항</dt>
+        <dd>조사할 매장·창고의 위치, 진열대·보관실·랙 등 포함할 구역, 예상 수량과 희망 일정</dd>
+        <dt>스탁원이 수행하는 작업</dt>
+        <dd>현장에서 상품 라벨을 확인하고 구역·품번·색상·사이즈별로 실제 수량을 기록합니다. 라벨을 읽기 어려운 상품은 별도 확인 항목으로 남깁니다.</dd>
+        <dt>전달하는 내용</dt>
+        <dd>구역과 품목별 실사 수량, 집계 단위, 추가 확인이 필요한 품목</dd>
+      </dl>
+    </article>
+    <article class="scope-card">
+      <h3>전산 재고 대조 및 재검수</h3>
+      <dl>
+        <dt>고객사가 준비하실 자료</dt>
+        <dd>상품 식별 정보와 기준 시점의 품목별 전산 수량, 해당 시점 이후 판매·입출고·이동 기록</dd>
+        <dt>스탁원이 수행하는 작업</dt>
+        <dd>전산 수량을 실사 수량과 비교하고 차이가 있는 품목은 위치·색상·사이즈를 확인해 다시 셉니다.</dd>
+        <dt>전달하는 내용</dt>
+        <dd>전산·실사 수량과 차이 내역, 재검수 결과, 추가로 확인해야 할 기록이나 보관 위치</dd>
+      </dl>
+    </article>
+    <article class="scope-card">
+      <h3>정기 실사·시즌 마감·인수인계</h3>
+      <dl>
+        <dt>고객사가 알려주실 사항</dt>
+        <dd>실사 기준일, 영업·입출고 일정, 이전 결과와 비교할 경우 기존 실사표와 구역 또는 품목코드 변경 내역</dd>
+        <dt>스탁원이 수행하는 작업</dt>
+        <dd>기준일에 맞춰 현장 재고를 집계하고, 비교를 요청하신 경우 이전 실사와 맞춰 볼 구역과 품목 기준을 함께 협의합니다.</dd>
+        <dt>전달하는 내용</dt>
+        <dd>기준일의 실사 결과와 마감 또는 인수인계 때 확인해야 할 차이 품목 목록</dd>
+      </dl>
+    </article>
   </div>
-  <p class="service-order-contact">스탁원(STOCKONE) · 사업자등록번호 185-16-02538 · <a href="tel:01095362063">010-9536-2063</a></p>
+  <p class="scope-note">반품·불량·이동 대기 재고의 포함 여부와 박스·낱개 집계 기준은 작업 전에 정합니다. 전산 대조를 의뢰하실 경우, 조사 중 발생하는 판매·이동을 어느 시점의 기록으로 대조할지도 확인합니다.</p>
+  <p class="service-order-contact">서비스 제공 업체 스탁원(STOCKONE) · 사업자등록번호 185-16-02538 · <a href="tel:01095362063">010-9536-2063</a></p>
 </section>
 <section id="field-work" class="work-section wrap" aria-labelledby="work-heading"><div class="work-heading"><h2 id="work-heading">스탁원이 현장에서 확인하는 항목</h2><p>상품 식별에 필요한 라벨을 확인하고, 조사 범위에 포함된 진열·보관 구역별로 수량을 기록합니다.</p></div><div class="work-grid"><figure><div class="work-photo"><img src="assets/compatibility/inventory-scan.png" alt="의류 매장에서 상품 라벨을 스캐너로 확인하는 모습" width="720" height="658" decoding="async"></div><figcaption><h3>상품 라벨 확인</h3><p>바코드나 라벨을 확인해 품번·색상·사이즈를 구분합니다. 라벨이 훼손되었거나 확인이 필요한 상품은 조사 기록에 따로 표시합니다.</p></figcaption></figure><figure><div class="work-photo"><img src="assets/compatibility/inventory-count.png" alt="매장에 보관된 포장 상품을 구분하고 수량을 살피는 모습" width="720" height="658" decoding="async"></div><figcaption><h3>구역별 보관 상품 집계</h3><p>진열 공간과 보관 공간 수량을 따로 남깁니다. 박스와 낱개가 섞여 있으면 협의한 수량 단위로 정리합니다.</p></figcaption></figure></div></section>
 <section id="report" class="report-section" aria-labelledby="report-heading">
@@ -172,7 +212,10 @@
   <div class="principles"><article><span>PRINCIPLE 01</span><h3>범위를 분명하게</h3><p>조사 대상과 공간, 확인할 항목을 먼저 협의해 현장에서의 기준을 맞춥니다.</p></article><article><span>PRINCIPLE 02</span><h3>상품을 꼼꼼하게</h3><p>품목과 위치를 구분해 실제 상품을 확인하고, 추가 점검이 필요한 항목을 살핍니다.</p></article><article><span>PRINCIPLE 03</span><h3>결과는 이해하기 쉽게</h3><p>확인한 재고와 점검 내용을 정리해 다음 운영 계획에 활용할 수 있도록 합니다.</p></article></div>
 </details>
 </section>
-<section class="services" id="services"><div class="section wrap"><div class="section-label"><p class="eyebrow">OUR SERVICES</p><span>02 / SERVICES</span></div><div class="heading"><h2>현장에 맞게,<br>필요한 범위만큼.</h2><p>사업장 유형과 조사 목적을 알려주세요.<br>필요한 재고조사 범위를 함께 정합니다.</p></div><div class="cards"><article class="card"><div class="card-art service-photo"><img src="assets/mobile/service-store.webp" alt="의류 매장의 상품 진열과 마네킹 모습" width="720" height="960" decoding="async"></div><small>SERVICE 01</small><h3>매장 재고조사</h3><p>판매 공간과 매장 내 보관실을 조사 구역으로 나눕니다. 의류는 품번·색상·사이즈를, 신발은 모델·색상·사이즈를 구분해 기록합니다. 피팅룸이나 별도 보관 구역의 포함 여부는 사전에 정합니다.</p><div class="card-tail">브랜드 매장 · 백화점 · 아울렛 · 로드숍</div><a class="service-guide-link" href="inventory-guide.html#store">매장 조사 범위 자세히 보기</a></article><article class="card"><div class="card-art service-photo"><img src="assets/compatibility/service-warehouse.png" alt="창고 선반에 품목별로 보관된 의류 재고" width="720" height="960" decoding="async"></div><small>SERVICE 02</small><h3>창고·보관 재고조사</h3><p>선반·랙 등 보관 위치별로 실사 순서를 정하고 품목과 수량을 기록합니다. 낱개와 박스 단위가 섞여 있으면 집계 단위를 먼저 맞추고, 미개봉 박스 확인 방식과 반품 대기 구역의 포함 여부를 협의합니다.</p><div class="card-tail">보관 공간 · 창고 · 물류 재고</div><a class="service-guide-link" href="inventory-guide.html#warehouse">창고 조사 범위 자세히 보기</a></article><article class="card"><div class="card-art service-photo service-report"><img src="assets/compatibility/service-inventory-report.png" alt="정기·목적별 재고조사 결과표와 품목별 재고 요약표 예시" width="720" height="360" decoding="async"></div><small>SERVICE 03</small><h3>정기·목적별 조사</h3><p>월·분기별 점검, 시즌 마감, 인수인계에 맞춰 조사 기준일과 범위를 정합니다. 이전 결과와 비교할 계획이라면 품목코드와 조사 구역을 어떻게 맞출지도 함께 확인합니다.</p><div class="card-tail">정기 실사 · 시즌 마감 · 인수인계</div><a class="service-guide-link" href="inventory-guide.html#closing">정기·마감 조사 자세히 보기</a></article></div></div></section>
+<section class="services" id="services"><div class="section wrap"><div class="section-label"><p class="eyebrow">OUR SERVICES</p><span>02 / SERVICES</span></div><div class="heading"><h2>현장에 맞게,<br>필요한 범위만큼.</h2><p>사업장 유형과 조사 목적을 알려주세요.<br>필요한 재고조사 범위를 함께 정합니다.</p></div><div class="cards"><article class="card"><div class="card-art service-photo"><img src="assets/mobile/service-store.webp" alt="의류 매장의 상품 진열과 마네킹 모습" width="720" height="960" decoding="async"></div><small>SERVICE 01</small><h3>매장 재고조사</h3><p>판매 공간과 매장 내 보관실을 조사 구역으로 나눕니다. 의류는 품번·색상·사이즈를, 신발은 모델·색상·사이즈를 구분해 기록합니다. 피팅룸이나 별도 보관 구역의 포함 여부는 사전에 정합니다.</p><div class="card-tail">브랜드 매장 · 백화점 · 아울렛 · 로드숍</div><a class="service-guide-link" href="inventory-guide.html#store">매장 조사 범위 자세히 보기</a></article><article class="card"><div class="card-art service-photo"><img src="assets/compatibility/service-warehouse.png" alt="창고 선반에 품목별로 보관된 의류 재고" width="720" height="960" decoding="async"></div><small>SERVICE 02</small><h3>창고·보관 재고조사</h3><p>선반·랙 등 보관 위치별로 실사 순서를 정하고 품목과 수량을 기록합니다. 낱개와 박스 단위가 섞여 있으면 집계 단위를 먼저 맞추고, 미개봉 박스 확인 방식과 반품 대기 구역의 포함 여부를 협의합니다.</p><div class="card-tail">보관 공간 · 창고 · 물류 재고</div><a class="service-guide-link" href="inventory-guide.html#warehouse">창고 조사 범위 자세히 보기</a></article><article class="card"><div class="card-art service-record">
+  <p>마감·인수인계 실사 기록 항목</p>
+  <ul><li>조사 기준일과 대상 구역</li><li>품번·색상·사이즈별 실사 수량</li><li>전산 수량과의 차이 및 후속 확인 사항</li></ul>
+</div><small>SERVICE 03</small><h3>정기·목적별 조사</h3><p>월·분기별 점검, 시즌 마감, 인수인계에 맞춰 조사 기준일과 범위를 정합니다. 이전 결과와 비교할 계획이라면 품목코드와 조사 구역을 어떻게 맞출지도 함께 확인합니다.</p><div class="card-tail">정기 실사 · 시즌 마감 · 인수인계</div><a class="service-guide-link" href="inventory-guide.html#closing">정기·마감 조사 자세히 보기</a></article></div></div></section>
 <section id="process" class="section wrap"><div class="section-label"><p class="eyebrow">HOW WE WORK</p><span>03 / PROCESS</span></div><div class="heading"><h2>복잡한 재고조사,<br>순서는 명확하게.</h2><p>문의부터 결과 확인까지,<br>각 단계에 필요한 내용을 함께 준비합니다.</p></div><ol class="steps"><li><span class="number">01</span><div><h3>문의 및 범위 협의</h3><p>사업장 위치, 대략적인 상품 수량과 품목 수, 희망 일정을 확인합니다. 조사 대상 구역과 전산 재고 대조 여부, 인도할 결과표 항목을 협의합니다.</p></div><span class="arrow" aria-hidden="true">↗</span></li><li><span class="number">02</span><div><h3>일정 및 현장 준비</h3><p>영업 시간과 상품 배치를 고려해 조사 순서를 정합니다. 전산 재고를 대조할 경우 자료 추출 기준 시점을 맞추고, 조사 중 발생한 판매·입출고·이동의 기록 방법을 협의합니다.</p></div><span class="arrow" aria-hidden="true">↗</span></li><li><span class="number">03</span><div><h3>현장 재고조사</h3><p>구역을 따라 바코드나 상품 라벨을 확인하고 품목별 수량을 기록합니다. 수량이 다르거나 라벨을 확인하기 어려운 품목은 조사 범위 안에서 다시 확인합니다.</p></div><span class="arrow" aria-hidden="true">↗</span></li><li><span class="number">04</span><div><h3>결과 확인 및 전달</h3><p>구역·품목별 실사 수량을 정리합니다. 전산 대조를 포함한 경우 수량 차이와 재검수 결과를 표시하고, 원인이 확인되지 않은 품목은 추가 확인 대상으로 안내합니다.</p></div><span class="arrow" aria-hidden="true">✓</span></li></ol></section>
 
 <section class="section wrap preparation" aria-labelledby="preparation-heading">
