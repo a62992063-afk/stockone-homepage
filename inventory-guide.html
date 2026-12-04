@@ -3,65 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>재고조사 상세 안내 | 스탁원</title>
+<title>서비스 소개 | 스탁원 재고조사</title>
 <meta name="description" content="스탁원의 의류·신발 매장, 창고, 시즌 마감 재고조사 범위와 고객 준비 자료, 수량 차이 재검수 방법 및 결과표 예시를 확인하세요.">
 <link rel="canonical" href="https://a62992063-afk.github.io/stockone-homepage/inventory-guide.html">
 <meta name="theme-color" content="#102a48">
-<style>
-* { box-sizing: border-box; }
-body { margin: 0; font: 16px/1.72 system-ui, "Malgun Gothic", sans-serif; color: #172b43; background: #fff; word-break: keep-all; }
-a { color: #174cbd; text-underline-offset: 3px; }
-a:focus-visible { outline: 3px solid #4678d5; outline-offset: 4px; }
-.wrap { max-width: 920px; margin: auto; padding: 0 24px; }
-header { border-bottom: 1px solid #dce5ef; }
-.header-row, nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
-.header-row { justify-content: space-between; padding-top: 16px; padding-bottom: 16px; }
-.brand { color: #172b43; font-weight: 800; text-decoration: none; }
-.hero { padding: 52px 0; background: #102a48; color: #fff; }
-.hero p { max-width: 640px; margin: 14px 0 0; color: #dce7f7; }
-h1 { margin: 0; font-size: clamp(30px, 6vw, 45px); line-height: 1.3; }
-.guide-nav { padding: 16px 0; border-bottom: 1px solid #dce5ef; background: #f2f6fc; }
-section.content { padding: 35px 0; border-bottom: 1px solid #dce5ef; }
-h2 { margin: 0 0 14px; font-size: 25px; }
-h3 { margin: 0 0 6px; font-size: 17px; }
-p { margin: 0 0 12px; }
-ol, ul { padding-left: 22px; }
-li + li { margin-top: 7px; }
-.callout { padding: 16px 18px; background: #f2f6fc; border-left: 3px solid #3764a6; border-radius: 4px; }
-.callout p { margin: 0; }
-.callout h3 { margin-bottom: 4px; }
-.download { display: inline-block; padding: 10px 16px; border-radius: 6px; color: #fff; background: #2856ad; text-decoration: none; font-weight: 700; }
-footer { padding: 24px 0; background: #f2f6fc; }
-footer p { margin: 0 0 5px; }
-@media (max-width: 530px) { .wrap { padding-left: 18px; padding-right: 18px; } .hero { padding: 38px 0; } section.content { padding: 26px 0; } }
-</style>
+<link rel="stylesheet" href="section-pages.css">
 </head>
 <body>
-<header>
+<header class="site-header">
   <div class="header-row wrap">
-    <a class="brand" href="./">스탁원 · STOCKONE</a>
-    <nav aria-label="사이트 메뉴"><a href="./#services">서비스 소개</a><a href="contact.html">재고조사 문의</a></nav>
+    <a class="brand" href="./" aria-label="스탁원 홈페이지"><span class="brand-mark" aria-hidden="true"><img src="assets/mobile/stockone-logo.webp" width="549" height="1280" alt=""></span><span>STOCK<b>ONE</b></span></a>
+    <nav class="site-menu" aria-label="주 메뉴"><a href="about.html">회사소개</a><a href="inventory-guide.html" aria-current="page">서비스 소개</a><a href="./#process">진행 절차</a></nav>
+    <a class="button" href="contact.html">문의하기</a>
+    <details class="phone-menu"><summary>메뉴</summary><nav aria-label="모바일 주 메뉴"><a href="about.html">회사소개</a><a href="inventory-guide.html" aria-current="page">서비스 소개</a><a href="./#process">진행 절차</a></nav></details>
   </div>
 </header>
 <main>
-  <div class="hero">
+  <section class="hero">
     <div class="wrap">
-      <h1>재고조사 범위와 결과물 안내</h1>
-      <p>스탁원에 매장·창고 실사를 의뢰하실 때 어떤 재고를 포함할지, 전산 수량과 차이가 날 때 어떻게 확인하는지, 결과표에서 무엇을 볼 수 있는지 안내합니다.</p>
+      <div><h1>서비스 소개</h1><p>매장과 창고의 실물 재고를 확인합니다. 대상 구역과 작업 일정, 전산 재고 대조 여부에 맞춰 실사를 진행하고 결과표를 전달합니다.</p></div>
+      <img class="hero-image" src="assets/compatibility/inventory-count.png" alt="보관 중인 상품 포장을 분류하고 확인하는 모습" width="720" height="658">
     </div>
-  </div>
-  <div class="guide-nav">
-    <nav class="wrap" aria-label="상세 안내 바로가기">
-      <a href="#store">의류·신발 매장</a>
-      <a href="#warehouse">창고·물류센터</a>
-      <a href="#closing">정기·시즌 마감</a>
-      <a href="#deliverable">결과표와 준비 자료</a>
-    </nav>
-  </div>
+  </section>
+  <nav class="guide-nav" aria-label="서비스 소개 바로가기"><div class="wrap">
+    <a class="is-default" href="#services-overview">서비스 안내</a><a href="#service-preparation">의뢰 전 준비</a><a href="#deliverable">업무와 결과물</a>
+  </div></nav>
 
+  <section id="services-overview" class="content"><div class="wrap">
+    <h2>서비스 안내</h2>
+    <p>현장에 맞는 조사 범위를 확인해 주세요.</p>
+    <ul class="service-types">
+      <li><a href="#store">의류·신발 매장</a></li><li><a href="#warehouse">창고·물류센터</a></li><li><a href="#closing">정기·시즌 마감</a></li>
+    </ul>
+  </div></section>
   <section id="store" class="content">
     <div class="wrap">
       <h2>의류·신발 매장 조사</h2>
+      <div class="service-layout"><img class="service-image" src="assets/mobile/service-store.webp" alt="의류 판매 공간과 진열 상품" width="720" height="960" loading="lazy"><div>
       <p>판매 공간과 매장 내부 보관실을 구분해 조사 범위를 정합니다. 피팅룸·카운터·반품 대기 공간에 재고가 있으면 포함 여부를 협의하고, 같은 상품이 여러 곳에 있을 때도 구역별 기록을 남겨 합산할 수 있도록 합니다.</p>
       <ol>
         <li><strong>상품 식별.</strong> 의류는 품번·색상·사이즈, 신발은 모델·색상·사이즈를 확인합니다. 라벨이 훼손된 상품이나 신발과 박스 표기가 다른 상품은 확인이 필요한 항목으로 표시합니다.</li>
@@ -69,12 +47,14 @@ footer p { margin: 0 0 5px; }
         <li><strong>차이 재검수.</strong> 전산 대조에서 차이가 나오면 다른 사이즈나 색상으로 기록됐는지, 인접 진열대나 보관실에 놓였는지 살피고 다시 셉니다.</li>
       </ol>
       <div class="callout"><h3>조사 예시 · 가상 상황</h3><p>같은 모델의 검정 240mm와 245mm가 한 선반에 섞여 있다면 박스 표기와 실물 라벨을 확인해 사이즈를 구분합니다. 실물 확인이 어려운 상품은 담당자가 확인할 수 있도록 표시합니다.</p></div>
+      </div></div>
     </div>
   </section>
 
   <section id="warehouse" class="content">
     <div class="wrap">
       <h2>창고·물류센터 조사</h2>
+      <div class="service-layout"><img class="service-image" src="assets/compatibility/service-warehouse.png" alt="창고의 보관 랙과 상자" width="720" height="960" loading="lazy"><div>
       <p>랙·선반·보관 구역을 기준으로 조사 위치를 정합니다. 같은 품목이 여러 랙에 나뉘어 있으면 품목별 총수량과 위치별 수량을 함께 확인할 수 있도록 기록합니다.</p>
       <ul>
         <li>박스 재고와 낱개 재고가 섞여 있으면 품목별 박스 입수와 집계 단위를 맞춥니다. 미개봉 박스 확인 방식은 사전에 협의합니다.</li>
@@ -82,42 +62,46 @@ footer p { margin: 0 0 5px; }
         <li>실사 시간 중 입출고가 계속되는 현장은 조사 기준 시점과 이동 기록을 확인해 차이 항목을 재검수합니다.</li>
       </ul>
       <div class="callout"><h3>수량 환산 예시 · 가상 상황</h3><p>박스당 12개로 확인된 상품이 미개봉 3박스와 낱개 5개라면, 낱개 단위 실사 수량은 3 × 12 + 5 = 41개입니다. 박스 입수를 확인할 수 없으면 확인 대상으로 남깁니다.</p></div>
+      </div></div>
     </div>
   </section>
 
   <section id="closing" class="content">
     <div class="wrap">
       <h2>정기 조사·시즌 마감·인수인계</h2>
+      <div class="service-layout"><img class="service-image" src="assets/compatibility/inventory-scan.png" alt="실사 대상 의류의 상품 라벨을 확인하는 모습" width="720" height="658" loading="lazy"><div>
       <p>월별·분기별 실사에서는 이전 결과와 비교할 수 있도록 조사 구역, 품목코드, 집계 단위를 맞춥니다. 시즌 마감이나 매장 인수인계에서는 해당 업무에 필요한 기준일과 담당자 확인 항목을 먼저 협의합니다.</p>
       <ul>
         <li><strong>기준 시점 합의.</strong> 전산 재고를 언제 추출할지 정하고, 이후 판매·입출고·이동을 어떻게 기록할지 확인합니다.</li>
         <li><strong>결과 비교.</strong> 이전 실사표와 현장 구역이나 품목코드가 달라졌다면 비교에 필요한 대응 관계를 정리합니다.</li>
         <li><strong>마감 확인.</strong> 재검수 이후에도 수량 차이가 남거나 이동 기록 확인이 필요한 품목은 후속 확인 목록에 정리합니다.</li>
       </ul>
+      </div></div>
     </div>
   </section>
 
-  <section id="deliverable" class="content">
-    <div class="wrap">
-      <h2>결과표와 준비 자료</h2>
-      <p>조사 결과는 구역·품목별 실사 수량으로 정리합니다. 전산 대조를 의뢰하신 경우 기준 전산 수량, 실사 수량, 차이, 추가 확인 사항을 함께 기재할 수 있습니다. 아래 예시는 결과표의 항목과 차이 계산을 확인할 수 있도록 만든 가상 데이터입니다. 엑셀에는 구역별 실사표, 차이 재검수 기록, 후속 확인 목록이 담겨 있습니다.</p>
-      <p><a class="download" href="inventory-report-example.xlsx" download>엑셀 결과표 예시 다운로드</a></p>
-      <p><a class="download" href="inventory-report-sample.csv" download>재고조사 결과표 예시 다운로드 (CSV)</a></p>
-      <h3>상담 전에 알려주실 내용</h3>
+  <section id="service-preparation" class="content"><div class="wrap">
+      <h2>의뢰 전 준비</h2>
       <ul>
         <li>조사 장소와 보관 구역, 대략적인 품목 수 또는 수량</li>
         <li>희망 조사일, 영업 시간, 작업 중 판매나 입출고가 계속되는지 여부</li>
         <li>전산 대조가 필요한 경우 품번·색상·사이즈가 포함된 상품 목록과 기준 재고 자료의 준비 여부</li>
       </ul>
+  </div></section>
+
+  <section id="deliverable" class="content">
+    <div class="wrap">
+      <h2>결과표와 준비 자료</h2>
+      <p>조사 결과는 구역·품목별 실사 수량으로 정리합니다. 전산 대조를 의뢰하신 경우 기준 전산 수량, 실사 수량, 차이, 추가 확인 사항을 함께 기재할 수 있습니다. 아래 예시는 결과표의 항목과 차이 계산을 확인할 수 있도록 만든 가상 데이터입니다. 엑셀에는 구역별 실사표, 차이 재검수 기록, 후속 확인 목록이 담겨 있습니다.</p>
+      <p><a class="button" href="inventory-report-example.xlsx" download>엑셀 결과표 예시 다운로드</a></p>
+      <p><a class="button" href="inventory-report-sample.csv" download>재고조사 결과표 예시 다운로드 (CSV)</a></p>
       <p><a href="contact.html">스탁원에 조사 범위와 일정 문의하기</a> · <a href="./#report">홈페이지 결과표 보기</a></p>
     </div>
   </section>
 </main>
-<footer>
-  <div class="wrap">
-    <p><strong>스탁원(STOCKONE)</strong></p>
-    <p><a href="tel:01095362063">010-9536-2063</a> · <a href="mailto:stockone0615@gmail.com">stockone0615@gmail.com</a></p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <p><strong>스탁원(STOCKONE)</strong></p>
+  <p><a href="tel:01095362063">010-9536-2063</a> · <a href="mailto:stockone0615@gmail.com">stockone0615@gmail.com</a></p>
+</div></footer>
 </body>
 </html>
